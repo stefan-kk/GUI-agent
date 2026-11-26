@@ -1,0 +1,35 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# 本地模型与大数据（禁止进仓库）
+models/
+weights/
+*.safetensors
+*.bin
+*.gguf
+data/raw/
+data/processed/
+
+# 运行产物
+logs/
+*.log
+outputs/
+screenshots/
+my_screen.png
+*_ocr.png
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 密钥（即使私有化也养成习惯）
+.env
+*.pem

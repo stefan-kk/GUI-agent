@@ -1,0 +1,12 @@
+# W1 环境：先保证 GPU 推理底座；OCR/动作库周三周四再补
+torch
+torchvision
+
+# 下列依赖按日安装，勿一次全装以免排错困难
+# mss
+# Pillow
+# opencv-python
+# easyocr  # 或 paddleocr，周三选定后再写入版本
+# pynput
+# pyautogui
+# pytest
