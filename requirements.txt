@@ -1,12 +1,18 @@
-# W1 环境：先保证 GPU 推理底座；OCR/动作库周三周四再补
+# W1 环境
 torch
 torchvision
 
-# 下列依赖按日安装，勿一次全装以免排错困难
-# mss
-# Pillow
-# opencv-python
-# easyocr  # 或 paddleocr，周三选定后再写入版本
+# 感知模块（W1 周三，OCR 选型：EasyOCR）
+mss
+Pillow
+opencv-python-headless
+numpy
+easyocr
+
+# PaddleOCR 已安装但本机 Windows + paddle 3.3.1 oneDNN 无法推理，不作为依赖写入
+# paddlepaddle / paddleocr
+
+# 下列依赖周四再补
 # pynput
 # pyautogui
 # pytest
